@@ -7,3 +7,7 @@
 - [Tech Stack Explain](https://github.com/liuyuchen777/TLS1on1/wiki/Tech-Stack-Explain)
 
 ## 设计文档
+
+- [Serverless System (deprecated)](https://github.com/liuyuchen777/TLS1on1/wiki/Serverless-System)
+- [Profile/User System](https://github.com/liuyuchen777/TLS1on1/wiki/Profile-User-System)
+- [Chat System](https://github.com/liuyuchen777/TLS1on1/wiki/Chat-System)
