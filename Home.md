@@ -20,7 +20,7 @@
 
 ## 学习资料
 
-- [AWS Learn]()
+- [AWS Learn](https://github.com/liuyuchen777/TLS1on1/wiki/AWS-Learn)
 
 # 工作流程
 
